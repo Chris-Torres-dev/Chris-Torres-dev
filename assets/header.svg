@@ -1,0 +1,34 @@
+<svg width="1000" height="172" viewBox="0 0 1000 172" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Christopher Torres</title>
+  <desc id="desc">Machine learning and AI in New York City. A line of data points crosses a stylized skyline.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0.65">
+      <stop stop-color="#0a192d"/><stop offset=".55" stop-color="#101c31"/><stop offset="1" stop-color="#0c2737"/>
+    </linearGradient>
+    <linearGradient id="trace"><stop stop-color="#67a7ff"/><stop offset="1" stop-color="#53e2c5"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#a0caff" opacity=".21"/></pattern>
+    <pattern id="lit" width="9" height="11" patternUnits="userSpaceOnUse"><rect x="2" y="3" width="3" height="4" fill="#80b4d8" opacity=".17"/></pattern>
+    <clipPath id="edge"><rect width="1000" height="172" rx="15"/></clipPath>
+    <path id="city" d="M0 97H20V75H46V108H63V55H68V44H90V55H94V122H111L119 40H127L131 9L134 40H141L149 122H166V95H193V114H215V134H252V146H286V172H0Z M725 172V151H751V129H777V112H804V137H818V87H841V100H854V58H860V46H867L871 35L874 9L877 35L882 46H889V58H895V113H917V78H925V68H944V78H950V124H960V103H979V83H1000V172Z"/>
+    <path id="curve" d="M-5 142L65 117L131 128L190 96L250 137L327 146L404 138L506 151L604 137L679 146L754 120L812 132L871 87L929 110L1004 66"/>
+    <style>
+      text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;text-anchor:middle}
+      .sweep{stroke-dasharray:82 1100;animation:flow 7s linear infinite}
+      @keyframes flow{from{stroke-dashoffset:90}to{stroke-dashoffset:-1092}}
+      @media(prefers-reduced-motion:reduce){.sweep{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1000" height="172" fill="url(#sky)"/>
+    <rect width="1000" height="172" fill="url(#grid)"/>
+    <use href="#city" fill="#163551"/><use href="#city" fill="url(#lit)"/>
+    <text x="500" y="75" font-size="40" font-weight="700" letter-spacing="-1.4" fill="#f4f9ff">Hi, I’m Christopher Torres</text>
+    <text x="500" y="109" font-size="16" font-weight="600" letter-spacing="2.5" fill="#90dded">MACHINE LEARNING &amp; AI  ·  NYC</text>
+    <g fill="none" stroke-linejoin="round">
+      <use href="#curve" stroke="url(#trace)" stroke-width="2.4"/>
+      <use href="#curve" class="sweep" stroke="#f2fcff" stroke-width="3"/>
+    </g>
+    <g fill="#0d2035" stroke-width="2.5" stroke="#80b4ff"><circle cx="65" cy="117" r="4"/><circle cx="131" cy="128" r="4"/><circle cx="190" cy="96" r="4"/><circle cx="327" cy="146" r="4"/></g>
+    <g fill="#0d2035" stroke-width="2.5" stroke="#5cddcc"><circle cx="679" cy="146" r="4"/><circle cx="754" cy="120" r="4"/><circle cx="812" cy="132" r="4"/><circle cx="871" cy="87" r="4"/><circle cx="929" cy="110" r="4"/></g>
+  </g>
+</svg>

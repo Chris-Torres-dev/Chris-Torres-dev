@@ -1,83 +1,35 @@
-Hello everyone! I'm Chris 👋
+![Hi, I’m Christopher Torres — Machine Learning and AI in NYC](assets/header.svg)
 
+<p align="center">
+  <a href="https://chris-torres-dev.github.io/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/christopher-torres-96bb2a318/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:christopher.torres2132@gmail.com">Email</a>
+</p>
 
-🎓 Computer Science student at Brooklyn College (CUNY)
-🤖 Building machine learning models and full stack tools that actually ship
-⚡ Currently: ML/AI intern at the CUNY Building Performance Lab, modeling building energy data
-📍 Based in NYC — always open to learning and connecting
+I study computer science at **Brooklyn College, CUNY**. I’m interested in how machine learning can help us answer questions about the city I live in.
 
+**Did a building retrofit save energy, or was it just a warmer winter?** At the CUNY Building Performance Lab, I use Python and PostgreSQL to model how energy use changes with the weather. That gives me a baseline for comparing a building’s energy use before and after a retrofit.
 
+## Selected Projects
 
-About Me 💡
+| Project | What you can do |
+| :--- | :--- |
+| [SME Finder](https://github.com/Chris-Torres-dev/SME-Finder) | Search résumés locally by skill, check the matches, and export a shortlist to Excel. |
+| [CommuteSmart](https://github.com/Chris-Torres-dev/commutesmart) | Compare travel times and costs across NYC, even offline with borough-level estimates. |
+| [Rail Lab](https://github.com/Chris-Torres-dev/Work-Energy-Skate-Simulation) | Predict whether a skater will clear a rail, then change the launch speed and friction to test your prediction. |
 
-I'm a Computer Science student headed toward data science, machine learning, and climate tech. I like problems where messy real-world data turns into something useful.
+## Open Source & Teaching
 
-Right now that means two things: training energy models that measure how much a building saves after a retrofit, and running a production app I built and now operate end to end — backend, Docker deploys, releases, and the AI reliability that keeps it honest.
+| Where | My contribution |
+| :--- | :--- |
+| [GhostWriter Mobile · PR #2](https://github.com/boardwalk-ai/ghostwriter-mobile/pull/2) | Wrote offline tests for the Python agent, Go API, and Flutter client. |
+| Digital Girl, Inc. & Girls Who Code | Led hands-on programming and robotics activities for students. |
 
-🌐 Portfolio: chris-torres-dev.github.io
+<details>
+<summary><strong>Hackathon projects</strong></summary>
 
+- **Google** — Built a subway navigation assistant using live NYC transit data.
+- **Handshake × ChatGPT** — Built a web app with Gemini, Clerk, Stripe, and Supabase.
+- **Village Core** — Designed Gemini assistants for older adults and their caregivers.
 
-What I'm Working With 🧰
-
-
-Languages: Python, SQL, C++, Dart (Flutter), JavaScript
-Data & ML: pandas, PostgreSQL, regression modeling, model evaluation, multi provider AI (Gemini, OpenAI, Anthropic)
-Web, App & DevOps: Streamlit, Flutter, REST APIs, Docker, Supabase, Git, Linux (Arch, Ubuntu)
-
-
-
-Projects & Hands-On Experience 🛠️
-
-⚙️ SME Tracker — full stack app in production
-
-
-Built solo for the Village Core / InterGen workforce program, now a sellable product
-Ingests resumes and LinkedIn PDFs into a queryable knowledge base and matches candidates to roles
-Streamlit + Supabase + Docker, multi provider AI, deduplication, secure key handling
-
-
-🏙️ Building Energy ML (CUNY Building Performance Lab)
-
-
-Python ML models on high resolution building energy data with PostgreSQL on Ubuntu
-Weather normalized regression comparing energy use before and after retrofits
-
-
-🏆 Hackathons
-
-
-Google Hackathon: full stack subway navigation assistant using live NYC transit APIs and Google libraries
-Handshake ChatGPT Hackathon: web app with Clerk, Stripe, Google Gemini, and Supabase under time constraints
-Village Core AI Hackathon: custom Gemini Gems helping elderly users day to day and assisting caretakers
-
-
-🔐 Home Cybersecurity Lab
-
-
-Multi-VM network (Windows, Ubuntu, Kali) with pfSense, Suricata IDS, and a Splunk logging pipeline
-
-
-🛹 Physics Lab Final — Interactive Skate Simulation
-
-
-Small JavaScript game where users answer multiple-choice questions to move a character
-
-
-
-Teaching & Leadership 👥
-
-
-Taught coding and robotics concepts to students through internships (Digital Girl, Inc. / Girls Who Code)
-Led hands-on programming activities and guided learners through projects
-Enjoy making technical ideas clear and practical
-
-
-
-Let's Connect 🤝
-
-I'm always open to connecting with other students and people in tech — especially around data science, machine learning, climate tech, or full stack development.
-
-
-🌐 Portfolio: chris-torres-dev.github.io
-📧 Email: christopher.torres2132@gmail.com
-💼 LinkedIn: linkedin.com/in/christopher-torres-96bb2a318
+</details>
